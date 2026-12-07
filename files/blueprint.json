@@ -1,0 +1,2929 @@
+{
+ "note": "Workspace model for the fictional Fettle & Firth Growth. Space > Folder > List > task, as in ClickUp. Recurring tasks are shown once, with their settings.",
+ "customFields": [
+  {
+   "name": "Service",
+   "type": "dropdown",
+   "why": "Filters and groups every client view by service."
+  },
+  {
+   "name": "Account manager",
+   "type": "people",
+   "why": "One owner per client, shown on every client view."
+  },
+  {
+   "name": "Clients today",
+   "type": "labels",
+   "why": "On daily cards, so a client view can show who worked on it each day."
+  }
+ ],
+ "statuses": {
+  "client": [
+   {
+    "name": "To do",
+    "type": "open"
+   },
+   {
+    "name": "Doing",
+    "type": "active"
+   },
+   {
+    "name": "Waiting on client",
+    "type": "active"
+   },
+   {
+    "name": "Done",
+    "type": "done"
+   },
+   {
+    "name": "Skipped",
+    "type": "closed"
+   }
+  ],
+  "card": [
+   {
+    "name": "Today",
+    "type": "open"
+   },
+   {
+    "name": "Done",
+    "type": "done"
+   },
+   {
+    "name": "Skipped",
+    "type": "closed"
+   }
+  ]
+ },
+ "spaces": [
+  {
+   "name": "Clients",
+   "kind": "clients",
+   "folders": [
+    {
+     "name": "Brightwick Candles",
+     "client": "brightwick",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "brightwick",
+         "assignees": [
+          "callum"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "brightwick",
+         "service": "tts",
+         "assignees": [
+          "joy"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "brightwick",
+         "service": "meta",
+         "assignees": [
+          "hannah"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "brightwick",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "brightwick",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Moorland Pet Co",
+     "client": "moorland",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "moorland",
+         "assignees": [
+          "isla"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "moorland",
+         "service": "tts",
+         "assignees": [
+          "mark"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "moorland",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "moorland",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Kelpie Skincare",
+     "client": "kelpie",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "kelpie",
+         "assignees": [
+          "priya"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "kelpie",
+         "service": "meta",
+         "assignees": [
+          "paolo"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "kelpie",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "kelpie",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "kelpie",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "kelpie",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Northstitch Activewear",
+     "client": "northstitch",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "northstitch",
+         "assignees": [
+          "callum"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "northstitch",
+         "service": "tts",
+         "assignees": [
+          "rica"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "northstitch",
+         "service": "meta",
+         "assignees": [
+          "hannah"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Saltmarsh Coffee",
+     "client": "saltmarsh",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "saltmarsh",
+         "assignees": [
+          "isla"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "saltmarsh",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "saltmarsh",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Shopify builds",
+       "service": "web",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly build update sent",
+         "kind": "deliverable",
+         "client": "saltmarsh",
+         "service": "web",
+         "assignees": [
+          "jun"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fernhollow Supplements",
+     "client": "fernhollow",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "fernhollow",
+         "assignees": [
+          "priya"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "tts",
+         "assignees": [
+          "joy"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "meta",
+         "assignees": [
+          "paolo"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "fernhollow",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Little Puffin Baby",
+     "client": "puffin",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "puffin",
+         "assignees": [
+          "callum"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "puffin",
+         "service": "tts",
+         "assignees": [
+          "mark"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Grizzle Grooming",
+     "client": "grizzle",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "grizzle",
+         "assignees": [
+          "isla"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "grizzle",
+         "service": "meta",
+         "assignees": [
+          "hannah"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "grizzle",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "grizzle",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Cobble & Oak Home",
+     "client": "cobble",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "cobble",
+         "assignees": [
+          "priya"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Shopify builds",
+       "service": "web",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly build update sent",
+         "kind": "deliverable",
+         "client": "cobble",
+         "service": "web",
+         "assignees": [
+          "jun"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Tarn Hydration",
+     "client": "tarn",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "tarn",
+         "assignees": [
+          "callum"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "tarn",
+         "service": "tts",
+         "assignees": [
+          "rica"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "tarn",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "tarn",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Petalbox Haircare",
+     "client": "petalbox",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "petalbox",
+         "assignees": [
+          "isla"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "petalbox",
+         "service": "tts",
+         "assignees": [
+          "joy"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "petalbox",
+         "service": "meta",
+         "assignees": [
+          "paolo"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "petalbox",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "petalbox",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Ridgeline Outdoor",
+     "client": "ridgeline",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "ridgeline",
+         "assignees": [
+          "priya"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Meta ads",
+       "service": "meta",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "New ad creatives launched",
+         "kind": "deliverable",
+         "client": "ridgeline",
+         "service": "meta",
+         "assignees": [
+          "hannah"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 3
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "ridgeline",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "ridgeline",
+         "service": "email",
+         "assignees": [
+          "bea"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Shopify builds",
+       "service": "web",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly build update sent",
+         "kind": "deliverable",
+         "client": "ridgeline",
+         "service": "web",
+         "assignees": [
+          "jun"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Marram Swim",
+     "client": "marram",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "marram",
+         "assignees": [
+          "callum"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "TikTok Shop",
+       "service": "tts",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator sample requests approved",
+         "kind": "deliverable",
+         "client": "marram",
+         "service": "tts",
+         "assignees": [
+          "mark"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Creator seeding and UGC",
+       "service": "creator",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Creator shortlist approved by client",
+         "kind": "deliverable",
+         "client": "marram",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        },
+        {
+         "name": "UGC videos delivered to client",
+         "kind": "deliverable",
+         "client": "marram",
+         "service": "creator",
+         "assignees": [
+          "lara"
+         ],
+         "due": "2026-12-11",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 5
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quillfox Stationery",
+     "client": "quillfox",
+     "ended": false,
+     "archived": false,
+     "lists": [
+      {
+       "name": "Account",
+       "service": "account",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Weekly client report sent",
+         "kind": "report",
+         "client": "quillfox",
+         "assignees": [
+          "isla"
+         ],
+         "due": "2026-12-07",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 1
+         },
+         "subtasks": []
+        }
+       ]
+      },
+      {
+       "name": "Email and SMS",
+       "service": "email",
+       "statuses": [
+        "To do",
+        "Doing",
+        "Waiting on client",
+        "Done",
+        "Skipped"
+       ],
+       "tasks": [
+        {
+         "name": "Campaign copy approved by client",
+         "kind": "deliverable",
+         "client": "quillfox",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-09",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 2
+         },
+         "subtasks": []
+        },
+        {
+         "name": "Email and SMS campaign sent",
+         "kind": "deliverable",
+         "client": "quillfox",
+         "service": "email",
+         "assignees": [
+          "nina"
+         ],
+         "due": "2026-12-10",
+         "recurrence": {
+          "trigger": "on-schedule",
+          "createNew": true,
+          "weekly": 4
+         },
+         "subtasks": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Team",
+   "kind": "team",
+   "folders": [],
+   "lists": [
+    {
+     "name": "Daily cards",
+     "statuses": [
+      "Today",
+      "Done",
+      "Skipped"
+     ],
+     "tasks": [
+      {
+       "name": "Daily card: Callum (Mon)",
+       "kind": "card-template",
+       "person": "callum",
+       "assignees": [
+        "callum"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Callum (Tue)",
+       "kind": "card-template",
+       "person": "callum",
+       "assignees": [
+        "callum"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Callum (Wed)",
+       "kind": "card-template",
+       "person": "callum",
+       "assignees": [
+        "callum"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Callum (Thu)",
+       "kind": "card-template",
+       "person": "callum",
+       "assignees": [
+        "callum"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Callum (Fri)",
+       "kind": "card-template",
+       "person": "callum",
+       "assignees": [
+        "callum"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Isla (Mon)",
+       "kind": "card-template",
+       "person": "isla",
+       "assignees": [
+        "isla"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Isla (Tue)",
+       "kind": "card-template",
+       "person": "isla",
+       "assignees": [
+        "isla"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Isla (Wed)",
+       "kind": "card-template",
+       "person": "isla",
+       "assignees": [
+        "isla"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Isla (Thu)",
+       "kind": "card-template",
+       "person": "isla",
+       "assignees": [
+        "isla"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Isla (Fri)",
+       "kind": "card-template",
+       "person": "isla",
+       "assignees": [
+        "isla"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Priya (Mon)",
+       "kind": "card-template",
+       "person": "priya",
+       "assignees": [
+        "priya"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Priya (Tue)",
+       "kind": "card-template",
+       "person": "priya",
+       "assignees": [
+        "priya"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Priya (Wed)",
+       "kind": "card-template",
+       "person": "priya",
+       "assignees": [
+        "priya"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Priya (Thu)",
+       "kind": "card-template",
+       "person": "priya",
+       "assignees": [
+        "priya"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Priya (Fri)",
+       "kind": "card-template",
+       "person": "priya",
+       "assignees": [
+        "priya"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rory (Mon)",
+       "kind": "card-template",
+       "person": "rory",
+       "assignees": [
+        "rory"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rory (Tue)",
+       "kind": "card-template",
+       "person": "rory",
+       "assignees": [
+        "rory"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rory (Wed)",
+       "kind": "card-template",
+       "person": "rory",
+       "assignees": [
+        "rory"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rory (Thu)",
+       "kind": "card-template",
+       "person": "rory",
+       "assignees": [
+        "rory"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rory (Fri)",
+       "kind": "card-template",
+       "person": "rory",
+       "assignees": [
+        "rory"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Hannah (Mon)",
+       "kind": "card-template",
+       "person": "hannah",
+       "assignees": [
+        "hannah"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Hannah (Tue)",
+       "kind": "card-template",
+       "person": "hannah",
+       "assignees": [
+        "hannah"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Hannah (Wed)",
+       "kind": "card-template",
+       "person": "hannah",
+       "assignees": [
+        "hannah"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Hannah (Thu)",
+       "kind": "card-template",
+       "person": "hannah",
+       "assignees": [
+        "hannah"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Hannah (Fri)",
+       "kind": "card-template",
+       "person": "hannah",
+       "assignees": [
+        "hannah"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Joy (Mon)",
+       "kind": "card-template",
+       "person": "joy",
+       "assignees": [
+        "joy"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Joy (Tue)",
+       "kind": "card-template",
+       "person": "joy",
+       "assignees": [
+        "joy"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Joy (Wed)",
+       "kind": "card-template",
+       "person": "joy",
+       "assignees": [
+        "joy"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Joy (Thu)",
+       "kind": "card-template",
+       "person": "joy",
+       "assignees": [
+        "joy"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Joy (Fri)",
+       "kind": "card-template",
+       "person": "joy",
+       "assignees": [
+        "joy"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Mark (Mon)",
+       "kind": "card-template",
+       "person": "mark",
+       "assignees": [
+        "mark"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Mark (Tue)",
+       "kind": "card-template",
+       "person": "mark",
+       "assignees": [
+        "mark"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Mark (Wed)",
+       "kind": "card-template",
+       "person": "mark",
+       "assignees": [
+        "mark"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Mark (Thu)",
+       "kind": "card-template",
+       "person": "mark",
+       "assignees": [
+        "mark"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Mark (Fri)",
+       "kind": "card-template",
+       "person": "mark",
+       "assignees": [
+        "mark"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rica (Mon)",
+       "kind": "card-template",
+       "person": "rica",
+       "assignees": [
+        "rica"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rica (Tue)",
+       "kind": "card-template",
+       "person": "rica",
+       "assignees": [
+        "rica"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rica (Wed)",
+       "kind": "card-template",
+       "person": "rica",
+       "assignees": [
+        "rica"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rica (Thu)",
+       "kind": "card-template",
+       "person": "rica",
+       "assignees": [
+        "rica"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Rica (Fri)",
+       "kind": "card-template",
+       "person": "rica",
+       "assignees": [
+        "rica"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Paolo (Mon)",
+       "kind": "card-template",
+       "person": "paolo",
+       "assignees": [
+        "paolo"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Paolo (Tue)",
+       "kind": "card-template",
+       "person": "paolo",
+       "assignees": [
+        "paolo"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Paolo (Wed)",
+       "kind": "card-template",
+       "person": "paolo",
+       "assignees": [
+        "paolo"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Paolo (Thu)",
+       "kind": "card-template",
+       "person": "paolo",
+       "assignees": [
+        "paolo"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Paolo (Fri)",
+       "kind": "card-template",
+       "person": "paolo",
+       "assignees": [
+        "paolo"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Bea (Mon)",
+       "kind": "card-template",
+       "person": "bea",
+       "assignees": [
+        "bea"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Bea (Tue)",
+       "kind": "card-template",
+       "person": "bea",
+       "assignees": [
+        "bea"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Bea (Wed)",
+       "kind": "card-template",
+       "person": "bea",
+       "assignees": [
+        "bea"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Bea (Thu)",
+       "kind": "card-template",
+       "person": "bea",
+       "assignees": [
+        "bea"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Bea (Fri)",
+       "kind": "card-template",
+       "person": "bea",
+       "assignees": [
+        "bea"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Nina (Mon)",
+       "kind": "card-template",
+       "person": "nina",
+       "assignees": [
+        "nina"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Nina (Tue)",
+       "kind": "card-template",
+       "person": "nina",
+       "assignees": [
+        "nina"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Nina (Wed)",
+       "kind": "card-template",
+       "person": "nina",
+       "assignees": [
+        "nina"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Nina (Thu)",
+       "kind": "card-template",
+       "person": "nina",
+       "assignees": [
+        "nina"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Nina (Fri)",
+       "kind": "card-template",
+       "person": "nina",
+       "assignees": [
+        "nina"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Lara (Mon)",
+       "kind": "card-template",
+       "person": "lara",
+       "assignees": [
+        "lara"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Lara (Tue)",
+       "kind": "card-template",
+       "person": "lara",
+       "assignees": [
+        "lara"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Lara (Wed)",
+       "kind": "card-template",
+       "person": "lara",
+       "assignees": [
+        "lara"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Lara (Thu)",
+       "kind": "card-template",
+       "person": "lara",
+       "assignees": [
+        "lara"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Lara (Fri)",
+       "kind": "card-template",
+       "person": "lara",
+       "assignees": [
+        "lara"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Jun (Mon)",
+       "kind": "card-template",
+       "person": "jun",
+       "assignees": [
+        "jun"
+       ],
+       "due": "2026-12-07",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 1,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Jun (Tue)",
+       "kind": "card-template",
+       "person": "jun",
+       "assignees": [
+        "jun"
+       ],
+       "due": "2026-12-08",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 2,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Jun (Wed)",
+       "kind": "card-template",
+       "person": "jun",
+       "assignees": [
+        "jun"
+       ],
+       "due": "2026-12-09",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 3,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Jun (Thu)",
+       "kind": "card-template",
+       "person": "jun",
+       "assignees": [
+        "jun"
+       ],
+       "due": "2026-12-10",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 4,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      },
+      {
+       "name": "Daily card: Jun (Fri)",
+       "kind": "card-template",
+       "person": "jun",
+       "assignees": [
+        "jun"
+       ],
+       "due": "2026-12-11",
+       "recurrence": {
+        "trigger": "on-schedule",
+        "createNew": true,
+        "weekly": 5,
+        "copy": [
+         "checklists"
+        ],
+        "keepChecked": false
+       },
+       "subtasks": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>One daily card per person: a ClickUp delivery blueprint for an ecommerce agency</title>
+<meta name="description" content="A working ClickUp delivery blueprint for a fictional UK and Philippines ecommerce agency: daily cards, client views, onboarding for any service mix, weekly work across two countries' holidays.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="brand">
+    <p class="agency">Fettle &amp; Firth Growth</p>
+    <h1>One daily card per person.<br>Every client on one screen.</h1>
+  </div>
+  <p class="lede">A ClickUp delivery blueprint for a fictional ecommerce agency in Edinburgh and Manila: 14 brands, five services, 13 people. Everything below runs on the same rules, over the eight weeks from 7&nbsp;December&nbsp;2026, with both countries' real public holidays.</p>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div role="tablist" aria-label="Sections" id="tablist">
+    <button role="tab" id="t-day" aria-controls="p-day" aria-selected="true">My day</button>
+    <button role="tab" id="t-client" aria-controls="p-client" aria-selected="false" tabindex="-1">Client at a glance</button>
+    <button role="tab" id="t-workspace" aria-controls="p-workspace" aria-selected="false" tabindex="-1">The workspace</button>
+    <button role="tab" id="t-new" aria-controls="p-new" aria-selected="false" tabindex="-1">New client</button>
+    <button role="tab" id="t-holidays" aria-controls="p-holidays" aria-selected="false" tabindex="-1">Holidays</button>
+    <button role="tab" id="t-guide" aria-controls="p-guide" aria-selected="false" tabindex="-1">Team guide</button>
+    <button role="tab" id="t-measured" aria-controls="p-measured" aria-selected="false" tabindex="-1">Measured</button>
+  </div>
+</nav>
+
+<main id="main">
+<p id="live" class="visually-hidden" aria-live="polite"></p>
+
+<section role="tabpanel" id="p-day" aria-labelledby="t-day" tabindex="0">
+  <div class="panel-head">
+    <h2>My day</h2>
+    <p>What each person opens in the morning: one view in ClickUp (Everything level, Me Mode on, due today). Their daily card on top, the client deliverables due from them below.</p>
+  </div>
+  <div class="controls" id="day-controls">
+    <label>Person <select id="day-person"></select></label>
+    <div class="daypicker">
+      <button type="button" id="day-prev" aria-label="Previous working day">Previous</button>
+      <label>Date <select id="day-date"></select></label>
+      <button type="button" id="day-next" aria-label="Next working day">Next</button>
+    </div>
+  </div>
+  <div class="day-layout">
+    <article class="sheet" id="day-card" aria-labelledby="day-card-title"></article>
+    <aside class="side" id="day-side"></aside>
+  </div>
+</section>
+
+<section role="tabpanel" id="p-client" aria-labelledby="t-client" tabindex="0" hidden>
+  <div class="panel-head">
+    <h2>Client at a glance</h2>
+    <p>One client folder, one screen: every service the brand buys, this week's deliverables with owner and status, and the daily cards that worked on it. This is the folder's list view, grouped by list.</p>
+  </div>
+  <div class="controls">
+    <label>Client <select id="client-pick"></select></label>
+    <label>Week <select id="client-week"></select></label>
+  </div>
+  <div id="client-view"></div>
+</section>
+
+<section role="tabpanel" id="p-workspace" aria-labelledby="t-workspace" tabindex="0" hidden>
+  
+  <div class="panel-head"><h2>The workspace</h2>
+  <p>Two Spaces. A client folder holds Account plus one list per service the brand buys, so a client on three services is one folder with four lists. The team's daily cards live in one list. 5 statuses, 3 custom fields, no subtasks inside subtasks.</p></div>
+  <div class="tree">
+    <div class="box"><h3>Clients space</h3><ul>
+      <li><span class="kind">Folder</span>Fernhollow Supplements<ul><li><span class="kind">List</span>Account<ul><li><span class="kind">Weekly</span>Weekly client report sent</li></ul></li><li><span class="kind">List</span>TikTok Shop <span class="svc svc-tts"></span><ul><li><span class="kind">Weekly</span>Creator sample requests approved</li></ul></li><li><span class="kind">List</span>Meta ads <span class="svc svc-meta"></span><ul><li><span class="kind">Weekly</span>New ad creatives launched</li></ul></li><li><span class="kind">List</span>Email and SMS <span class="svc svc-email"></span><ul><li><span class="kind">Weekly</span>Campaign copy approved by client</li><li><span class="kind">Weekly</span>Email and SMS campaign sent</li></ul></li><li><span class="kind">List</span>Creator seeding and UGC <span class="svc svc-creator"></span><ul><li><span class="kind">Weekly</span>Creator shortlist approved by client</li><li><span class="kind">Weekly</span>UGC videos delivered to client</li></ul></li></ul></li>
+      <li><span class="kind">Folder</span>13 more client folders, same shape</li></ul></div>
+    <div class="box"><h3>Team space</h3><ul><li><span class="kind">List</span>Daily cards<ul>
+      <li><span class="kind">Weekly</span>Daily card: Joy (Mon)</li><li><span class="kind">Weekly</span>Daily card: Joy (Tue) ... (Fri)</li>
+      <li><span class="kind">Weekly</span>Five per person, 65 in all</li></ul></li></ul>
+      <h3>Statuses</h3><p>To do, Doing, Waiting on client, Done, Skipped. Daily cards: Today, Done, Skipped.</p>
+      <h3>Custom fields</h3><ul><li><strong>Service</strong>: Filters and groups every client view by service.</li><li><strong>Account manager</strong>: One owner per client, shown on every client view.</li><li><strong>Clients today</strong>: On daily cards, so a client view can show who worked on it each day.</li></ul></div>
+    <div class="box"><h3>Views</h3><ul>
+      <li><strong>My day</strong>: Everything level, Me Mode, due today or overdue. Everyone starts here.</li>
+      <li><strong>Client at a glance</strong>: each client folder, grouped by list, this week.</li>
+      <li><strong>This week</strong>: Clients space board, grouped by folder, for leadership.</li></ul>
+      <h3>Templates</h3><ul><li>Folder template: New client</li><li>Five list templates, one per service</li><li>Templates work on every ClickUp plan</li></ul>
+      <h3>Recurring settings</h3><p>Weekly, <strong>On schedule</strong>, <strong>Create new task</strong>, checklists copied unticked. Never "When done".</p></div>
+  </div>
+  <h3>What I would push back on</h3>
+  <p>Each of these is a common request that makes ClickUp harder to use. Each is also a check: the blueprint passes all 13, and the Measured tab shows it catching a planted example of each.</p>
+  <div class="rules"><div class="rule"><div><h4>At most 5 statuses in a list</h4><p class="ask">"A status for every step: briefed, in production, client review, approved, scheduled..."</p></div><p class="ans">Five statuses: To do, Doing, Waiting on client, Done, Skipped. The detail goes on the card or in a comment. Every extra status is a column people stop updating.</p></div><div class="rule"><div><h4>At most 4 custom fields, none meaning the same</h4><p class="ask">"A field for client, client name, brand, AM, account manager, priority level..."</p></div><p class="ans">The folder already says which client it is. Three fields: Service, Account manager, Clients today. Two fields for one meaning split every filter in two.</p></div><div class="rule"><div><h4>Client work lives in that client's folder</h4><p class="ask">"Put it wherever is quickest for now."</p></div><p class="ans">Every client task lives in that client's folder, in the list for its service. Then the client view is complete without anyone checking.</p></div><div class="rule"><div><h4>Every task has an owner</h4><p class="ask">"Leave it unassigned; someone will pick it up."</p></div><p class="ans">A task with no owner is on nobody's daily card, so nobody does it.</p></div><div class="rule"><div><h4>Every deliverable has a due date</h4><p class="ask">"No dates on deliverables; we know roughly when."</p></div><p class="ans">A deliverable without a date never shows up on a daily card or a client view for this week.</p></div><div class="rule"><div><h4>No subtasks inside subtasks; no subtasks on daily cards</h4><p class="ask">"Break the report into subtasks, and those into smaller ones."</p></div><p class="ans">One level at most. A daily card uses a checklist, not subtasks, so it stays one card.</p></div><div class="rule"><div><h4>A client folder holds Account plus one list per service bought</h4><p class="ask">"Add a Misc list for anything that doesn't fit."</p></div><p class="ans">A client folder holds Account, plus one list for each service the client buys. Nothing else. Then you see the services at a glance.</p></div><div class="rule"><div><h4>Recurring work repeats On schedule and creates a new task</h4><p class="ask">"Set the weekly tasks to repeat when they are done."</p></div><p class="ans">On schedule, with Create new task. With &quot;when done&quot;, a report still open next Monday means that week gets no task of its own.</p></div><div class="rule"><div><h4>One weekly report per client, not one per service</h4><p class="ask">"Each service team sends its own weekly report."</p></div><p class="ans">A brand on three services gets one Monday report from its account manager, with every service in it. Each team adds its numbers on Friday.</p></div><div class="rule"><div><h4>A client who leaves is archived the same day</h4><p class="ask">"Keep their folder open in case they come back."</p></div><p class="ans">Archive the folder. ClickUp stops recurring tasks in archived folders, and you can unarchive it if they return.</p></div><div class="rule"><div><h4>One daily card per person per working day</h4><p class="ask">"People can make their own to-do tasks each day."</p></div><p class="ans">One card per person per working day, made by ClickUp from that weekday's template. Same place, same shape, every day.</p></div><div class="rule"><div><h4>No deliverable falls due on its owner's day off</h4><p class="ask">"Let ClickUp repeat the weekly tasks; it skips weekends."</p></div><p class="ans">ClickUp skips weekends but not public holidays. The holiday sheet moves each one before the week starts.</p></div><div class="rule"><div><h4>No daily card over 14 lines</h4><p class="ask">"Just add it to their card."</p></div><p class="ans">Over 14 lines, a card is a backlog. Move work to a colleague or another day.</p></div></div>
+  <h3>Why stay on ClickUp</h3>
+  <p>The tool is not the problem; the structure is. Your team already knows ClickUp, it has the three things phase 1 needs (templates on every plan, recurring tasks that run on schedule, Me Mode), and moving tools would spend the first month on retraining instead of on a clean start.</p>
+  <h3>Files</h3><p><a href="files/setup-notes.md" download>Setup notes for ClickUp</a>, <a href="files/blueprint.json" download>the workspace model (JSON)</a>, <a href="files/holiday-sheet.csv" download>the holiday sheet</a>, <a href="files/team-guide.md" download>the team guide</a>.</p>
+  <pre tabindex="0" aria-label="Part of the workspace model"><code>{
+  &quot;space&quot;: &quot;Clients&quot;,
+  &quot;folder&quot;: &quot;Fernhollow Supplements&quot;,
+  &quot;list&quot;: &quot;TikTok Shop&quot;,
+  &quot;task&quot;: {
+    &quot;name&quot;: &quot;Creator sample requests approved&quot;,
+    &quot;kind&quot;: &quot;deliverable&quot;,
+    &quot;client&quot;: &quot;fernhollow&quot;,
+    &quot;service&quot;: &quot;tts&quot;,
+    &quot;assignees&quot;: [
+      &quot;joy&quot;
+    ],
+    &quot;due&quot;: &quot;2026-12-09&quot;,
+    &quot;recurrence&quot;: {
+      &quot;trigger&quot;: &quot;on-schedule&quot;,
+      &quot;createNew&quot;: true,
+      &quot;weekly&quot;: 2
+    },
+    &quot;subtasks&quot;: []
+  }
+}</code></pre>
+</section>
+
+<section role="tabpanel" id="p-new" aria-labelledby="t-new" tabindex="0" hidden>
+  <div class="panel-head">
+    <h2>New client</h2>
+    <p>The onboarding template for any mix of the five services. Shared setup once. Each access request once, even when two services need it. Dates count working days in each owner's own country, so Christmas in Manila and New Year in Edinburgh are already out of the way.</p>
+  </div>
+  <form class="controls new-form" id="new-form" novalidate>
+    <label>Client name <input id="new-name" type="text" value="Wynd &amp; Wool Knitwear" maxlength="40" autocomplete="off"></label>
+    <fieldset class="svc-pick"><legend>Services</legend><div id="new-services"></div></fieldset>
+    <label>Kickoff <select id="new-start"></select></label>
+  </form>
+  <div id="new-out"></div>
+</section>
+
+<section role="tabpanel" id="p-holidays" aria-labelledby="t-holidays" tabindex="0" hidden>
+  <div class="panel-head">
+    <h2>Holidays</h2>
+    <p>ClickUp's recurring tasks can skip weekends, but its help pages say they <q>can recur on non-working days</q>. Between 8&nbsp;December and 1&nbsp;January the two offices have seven weekday holidays between them. The holiday sheet lists every deliverable to move and every card to set to Skipped, before the week starts.</p>
+  </div>
+  <div id="hol-cal" class="hol-cal"></div>
+  <div class="controls"><label>Show <select id="hol-person"><option value="">Everyone</option></select></label> <a class="dl" href="files/holiday-sheet.csv" download>Download the holiday sheet (CSV)</a></div>
+  <div id="hol-sheet"></div>
+</section>
+
+<section role="tabpanel" id="p-guide" aria-labelledby="t-guide" tabindex="0" hidden>
+  
+  <div class="panel-head"><h2>Team guide</h2><p>The short written guide, for a team where English is not everyone's first language: short sentences, one word for one thing, no idioms. Checked by a script on every build.</p></div>
+  <div class="guide-layout"><article class="guide" aria-label="The team guide"><h1>How we use ClickUp: the team guide</h1>
+<p>Fettle &amp; Firth Growth. Version 1. Please read it once. It takes about five minutes.</p>
+<h2>The idea</h2>
+<p>We use ClickUp for client delivery. Each day you need two things. You need your daily card. You need the deliverables due from you. Both are in one view. It is called My day.</p>
+<h2>Where things are</h2>
+<ul>
+<li>The Clients space has one client folder for each client.</li>
+<li>A client folder has a list called Account. It also has one list for each service the client buys.</li>
+<li>Our five services are TikTok Shop, Meta ads, Email and SMS, Creator seeding and UGC, and Shopify builds.</li>
+<li>The Team space has one list. It is called Daily cards.</li>
+</ul>
+<h2>Start your day</h2>
+<ol>
+<li>Open My day. It shows only your work.</li>
+<li>Open your daily card for today. It has one line for each job. The lines are grouped by client.</li>
+<li>Tick each line when you finish it.</li>
+<li>Under your card you see the deliverables due from you. Change their status while you work.</li>
+<li>At the end of the day, set your daily card to Done.</li>
+</ol>
+<p>ClickUp makes your daily cards one week ahead. My day shows only the card for today.</p>
+<h2>A task or a line?</h2>
+<p>Ask one question. Is someone else waiting for it?</p>
+<ul>
+<li>Yes: it is a deliverable. It lives in the client folder, in the list for its service. It has one owner and a due date.</li>
+<li>No: it is a line on your daily card.</li>
+</ul>
+<p>Example: "Weekly client report sent" is a deliverable. "GMV Max check" is a line.</p>
+<h2>The five statuses</h2>
+<ul>
+<li>To do: not started.</li>
+<li>Doing: you are working on it.</li>
+<li>Waiting on client: we need an answer or an approval from the client. Write what we need in a comment.</li>
+<li>Done: finished.</li>
+<li>Skipped: we did not do it, on purpose. For example, on a public holiday. Write the reason in a comment.</li>
+</ul>
+<p>Do not add new statuses. Ask your account manager first.</p>
+<h2>Weekly work</h2>
+<p>Weekly deliverables repeat on their own. ClickUp makes the next task on the due date. It does this even when the last task is still open. So one late task never removes the task for next week.</p>
+<p>Each client gets one weekly report. The account manager sends it on Monday. On Friday, each service adds its numbers. That Friday line is on your daily card.</p>
+<h2>Public holidays</h2>
+<p>ClickUp skips weekends. It does not skip public holidays in the UK or the Philippines.</p>
+<p>Before each month, your account manager shares the holiday sheet. It lists two things:</p>
+<ul>
+<li>deliverables to move, with the new date;</li>
+<li>daily cards to set to Skipped.</li>
+</ul>
+<p>To move a deliverable, change its due date. Move it by one or two days only. Do not move it to the date of next week's task, or later. Then ClickUp changes the whole schedule.</p>
+<p>If you see a daily card for your day off, set it to Skipped.</p>
+<h2>A new client</h2>
+<p>The account manager does this.</p>
+<ol>
+<li>Make the client folder from the template called New client.</li>
+<li>Add one list for each service the client buys. Use the list template for that service.</li>
+<li>The templates have the setup steps and the access we need. We ask for each access only once, even when two services need it.</li>
+<li>When a service goes live, switch on its weekly deliverables. This is the last step in each list.</li>
+</ol>
+<h2>When a client stops a service or leaves</h2>
+<ul>
+<li>The client stops one service: archive the list for that service.</li>
+<li>The client leaves: archive the client folder.</li>
+</ul>
+<p>ClickUp stops weekly tasks in archived lists and folders. If the client comes back, unarchive it.</p>
+<h2>Rules we keep</h2>
+<ul>
+<li>One home: client work lives in its client folder.</li>
+<li>Every task has one owner. Every deliverable has a due date.</li>
+<li>No subtasks inside subtasks. Daily cards use lines, not subtasks.</li>
+<li>Ask your account manager before you add a list, a field or a status.</li>
+<li>If your daily card has more than 14 lines, tell your account manager. We will move some work.</li>
+</ul>
+<h2>Words we use</h2>
+<ul>
+<li>Daily card: your one task for the day. It has one line for each job.</li>
+<li>Deliverable: work that someone else waits for. It has an owner and a due date.</li>
+<li>Client folder: everything for one client, in one place.</li>
+<li>My day: the view with your daily card and your deliverables.</li>
+<li>Waiting on client: we need the client to answer.</li>
+</ul>
+<h2>Who to ask</h2>
+<p>Ask your account manager first. For questions about ClickUp itself, ask Callum.</p></article>
+  <aside class="side"><div class="box"><h3>Checked</h3><dl class="kv">
+    <dt>Words</dt><dd>746</dd><dt>Sentences</dt><dd>107, average 7 words, longest 18</dd>
+    <dt>Flesch Reading Ease</dt><dd>86.2 (70 or more is plain English; automated syllable count)</dd>
+    <dt>Densest sentence</dt><dd>33% long words</dd>
+    <dt>Idioms</dt><dd>0</dd><dt>Second names for a term</dt><dd>0</dd></dl>
+    <p class="note">4 of 4 planted problems caught: an idiom, a second name for "daily card", a very long sentence, a dense paragraph.</p>
+    <p><a href="files/team-guide.md" download>Download the guide (Markdown)</a></p></div></aside></div>
+</section>
+
+<section role="tabpanel" id="p-measured" aria-labelledby="t-measured" tabindex="0" hidden>
+  
+  <div class="panel-head"><h2>Measured</h2><p>Every number here comes from the tests in the kit (<code>npm test</code>), run on the same code this page runs. The agency, its clients and its work are fictional; the holidays and the ClickUp behaviour are real.</p></div>
+  <div class="big">
+    <div><b>452</b><span>daily cards over 8 weeks: one per person per working day, none missing, none doubled</span></div>
+    <div><b>464</b><span>weekly deliverables, each once, none due on its owner's day off</span></div>
+    <div><b>1,116 of 1,116</b><span>onboarding plans pass: all 31 service mixes, 36 start days</span></div>
+    <div><b>112</b><span>client-weeks where the client view shows every deliverable, once</span></div>
+    <div><b>65 of 65</b><span>checks pass in 8 suites, plus 23 of 23 in the browser</span></div>
+  </div>
+  <div class="two">
+    <div class="box"><h3>Public holidays, left to ClickUp</h3><p>Over the 8 weeks, ClickUp's own recurrence would put <strong>78 deliverables</strong> due and make <strong>68 daily cards</strong> on someone's public holiday, for all 13 people. The holiday sheet lists every one: 78 deliverables and 79 card lines moved to a working day with room on the card (no card over 14 lines), 68 cards to set to Skipped.</p>
+      <p class="note">Sends, launches and deliveries move earlier; reports and approvals move later; no move reaches next week's date, which would change ClickUp's schedule.</p></div>
+    <div class="box"><h3>"When done" against "On schedule"</h3><p>Over 26 weeks of 58 weekly deliverables (1,508 in all), with per instance: 75% closed on the due date, 17% 1-4 days late, 8% 8-13 days late:</p>
+      <ul><li>On schedule: 0 weeks without their own task.</li><li>When done: <strong>118 weeks</strong> without their own task, because last week's was still open; 53 of 58 series hit.</li></ul>
+      <p class="note">The lateness mix is an assumption; the trigger behaviour is from ClickUp's help page.</p></div>
+  </div>
+  <h3>What each person sees, week of 14 December</h3>
+  <p>Items in each person's Me Mode view: the blueprint (5 daily cards plus the deliverables they own) against a modelled "grew without a plan" workspace (one task per small action, a report per service, subtasks). The cluttered model also has 55 tasks that week with no owner, which nobody's Me Mode shows.</p>
+  <div class="two"><div><div class="legend-row"><span><span class="key a"></span>Blueprint</span><span><span class="key b"></span>Cluttered model</span></div>
+  <div class="bars"><svg viewBox="0 0 394 396" role="img" aria-label="Items each person sees in Me Mode for the week of 14 December: blueprint against the cluttered model">
+  <text class="lab" x="0" y="21">Callum</text>
+    <rect class="a" x="64" y="6" width="96.8" height="12" rx="2"/><text x="164.8" y="16">10</text>
+    <rect class="b" x="64" y="19" width="193.5" height="12" rx="2"/><text x="261.5" y="29">20</text><text class="lab" x="0" y="51">Isla</text>
+    <rect class="a" x="64" y="36" width="96.8" height="12" rx="2"/><text x="164.8" y="46">10</text>
+    <rect class="b" x="64" y="49" width="193.5" height="12" rx="2"/><text x="261.5" y="59">20</text><text class="lab" x="0" y="81">Priya</text>
+    <rect class="a" x="64" y="66" width="87.1" height="12" rx="2"/><text x="155.1" y="76">9</text>
+    <rect class="b" x="64" y="79" width="212.9" height="12" rx="2"/><text x="280.9" y="89">22</text><text class="lab" x="0" y="111">Rory</text>
+    <rect class="a" x="64" y="96" width="48.4" height="12" rx="2"/><text x="116.4" y="106">5</text>
+    <rect class="b" x="64" y="109" width="280.6" height="12" rx="2"/><text x="348.6" y="119">29</text><text class="lab" x="0" y="141">Hannah</text>
+    <rect class="a" x="64" y="126" width="87.1" height="12" rx="2"/><text x="155.1" y="136">9</text>
+    <rect class="b" x="64" y="139" width="261.3" height="12" rx="2"/><text x="329.3" y="149">27</text><text class="lab" x="0" y="171">Joy</text>
+    <rect class="a" x="64" y="156" width="77.4" height="12" rx="2"/><text x="145.4" y="166">8</text>
+    <rect class="b" x="64" y="169" width="241.9" height="12" rx="2"/><text x="309.9" y="179">25</text><text class="lab" x="0" y="201">Mark</text>
+    <rect class="a" x="64" y="186" width="77.4" height="12" rx="2"/><text x="145.4" y="196">8</text>
+    <rect class="b" x="64" y="199" width="212.9" height="12" rx="2"/><text x="280.9" y="209">22</text><text class="lab" x="0" y="231">Rica</text>
+    <rect class="a" x="64" y="216" width="67.7" height="12" rx="2"/><text x="135.7" y="226">7</text>
+    <rect class="b" x="64" y="229" width="154.8" height="12" rx="2"/><text x="222.8" y="239">16</text><text class="lab" x="0" y="261">Paolo</text>
+    <rect class="a" x="64" y="246" width="77.4" height="12" rx="2"/><text x="145.4" y="256">8</text>
+    <rect class="b" x="64" y="259" width="203.2" height="12" rx="2"/><text x="271.2" y="269">21</text><text class="lab" x="0" y="291">Bea</text>
+    <rect class="a" x="64" y="276" width="125.8" height="12" rx="2"/><text x="193.8" y="286">13</text>
+    <rect class="b" x="64" y="289" width="203.2" height="12" rx="2"/><text x="271.2" y="299">21</text><text class="lab" x="0" y="321">Nina</text>
+    <rect class="a" x="64" y="306" width="106.5" height="12" rx="2"/><text x="174.5" y="316">11</text>
+    <rect class="b" x="64" y="319" width="164.5" height="12" rx="2"/><text x="232.5" y="329">17</text><text class="lab" x="0" y="351">Lara</text>
+    <rect class="a" x="64" y="336" width="164.5" height="12" rx="2"/><text x="232.5" y="346">17</text>
+    <rect class="b" x="64" y="349" width="300.0" height="12" rx="2"/><text x="368.0" y="359">31</text><text class="lab" x="0" y="381">Jun</text>
+    <rect class="a" x="64" y="366" width="77.4" height="12" rx="2"/><text x="145.4" y="376">8</text>
+    <rect class="b" x="64" y="379" width="164.5" height="12" rx="2"/><text x="232.5" y="389">17</text>
+</svg></div></div>
+  <div class="grid-scroll" tabindex="0" role="region" aria-label="Items per person table"><table><caption class="visually-hidden">Items per person, week of 14 December</caption><thead><tr><th scope="col">Person</th><th scope="col" class="num">Blueprint</th><th scope="col" class="num">Cluttered model</th><th scope="col" class="num">Lists in the cluttered model</th></tr></thead><tbody><tr><td>Callum</td><td class="num">10</td><td class="num">20</td><td class="num">10</td></tr><tr><td>Isla</td><td class="num">10</td><td class="num">20</td><td class="num">10</td></tr><tr><td>Priya</td><td class="num">9</td><td class="num">22</td><td class="num">11</td></tr><tr><td>Rory</td><td class="num">5</td><td class="num">29</td><td class="num">13</td></tr><tr><td>Hannah</td><td class="num">9</td><td class="num">27</td><td class="num">8</td></tr><tr><td>Joy</td><td class="num">8</td><td class="num">25</td><td class="num">6</td></tr><tr><td>Mark</td><td class="num">8</td><td class="num">22</td><td class="num">6</td></tr><tr><td>Rica</td><td class="num">7</td><td class="num">16</td><td class="num">4</td></tr><tr><td>Paolo</td><td class="num">8</td><td class="num">21</td><td class="num">6</td></tr><tr><td>Bea</td><td class="num">13</td><td class="num">21</td><td class="num">8</td></tr><tr><td>Nina</td><td class="num">11</td><td class="num">17</td><td class="num">6</td></tr><tr><td>Lara</td><td class="num">17</td><td class="num">31</td><td class="num">12</td></tr><tr><td>Jun</td><td class="num">8</td><td class="num">17</td><td class="num">6</td></tr></tbody></table></div></div>
+  <p>The whole week: <strong>123</strong> things to tick (65 cards carrying 238 lines, plus 58 deliverables), against <strong>350</strong> tasks with one task per action. One client on four services: 1 folder, against 4 spaces and 8 lists.</p>
+  <h3>The pushback rules, run on both</h3>
+  <div class="grid-scroll" tabindex="0" role="region" aria-label="Rules table"><table><thead><tr><th scope="col">Rule</th><th scope="col" class="num">Blueprint</th><th scope="col" class="num">Cluttered model</th><th scope="col">Planted mistake caught</th></tr></thead><tbody>
+  <tr><td>At most 5 statuses in a list</td><td class="num">0</td><td class="num">62</td><td>Yes, by this rule only</td></tr><tr><td>At most 4 custom fields, none meaning the same</td><td class="num">0</td><td class="num">4</td><td>Yes, by this rule only</td></tr><tr><td>Client work lives in that client's folder</td><td class="num">0</td><td class="num">2</td><td>Yes, by this rule only</td></tr><tr><td>Every task has an owner</td><td class="num">0</td><td class="num">87</td><td>Yes, by this rule only</td></tr><tr><td>Every deliverable has a due date</td><td class="num">0</td><td class="num">17</td><td>Yes, by this rule only</td></tr><tr><td>No subtasks inside subtasks; no subtasks on daily cards</td><td class="num">0</td><td class="num">31</td><td>Yes, by this rule only</td></tr><tr><td>A client folder holds Account plus one list per service bought</td><td class="num">0</td><td class="num">36</td><td>Yes, by this rule only</td></tr><tr><td>Recurring work repeats On schedule and creates a new task</td><td class="num">0</td><td class="num">121</td><td>Yes, by this rule only</td></tr><tr><td>One weekly report per client, not one per service</td><td class="num">0</td><td class="num">11</td><td>Yes, by this rule only</td></tr><tr><td>A client who leaves is archived the same day</td><td class="num">0</td><td class="num">2</td><td>Yes, by this rule only</td></tr><tr><td>One daily card per person per working day</td><td class="num">0</td><td class="num">13</td><td>Yes, by this rule only</td></tr><tr><td>No deliverable falls due on its owner's day off</td><td class="num">0</td><td class="num">78</td><td>Yes, by this rule only</td></tr><tr><td>No daily card over 14 lines</td><td class="num">0</td><td class="num">0</td><td>Yes, by this rule only</td></tr>
+  </tbody></table></div>
+  <h3>What was run</h3>
+  <div class="grid-scroll" tabindex="0" role="region" aria-label="Tests table"><table><thead><tr><th scope="col">Suite</th><th scope="col" class="num">Checks</th><th scope="col">Command</th></tr></thead><tbody>
+  <tr><td>holidays and working days</td><td class="num">12 of 12</td><td><code>node tests/calendar.test.mjs</code></td></tr><tr><td>weekly rhythm and holiday moves</td><td class="num">12 of 12</td><td><code>node tests/rhythm.test.mjs</code></td></tr><tr><td>daily cards</td><td class="num">7 of 7</td><td><code>node tests/cards.test.mjs</code></td></tr><tr><td>new-client onboarding</td><td class="num">8 of 8</td><td><code>node tests/onboarding.test.mjs</code></td></tr><tr><td>client at a glance</td><td class="num">4 of 4</td><td><code>node tests/glance.test.mjs</code></td></tr><tr><td>pushback rules (simplicity checks)</td><td class="num">5 of 5</td><td><code>node tests/lint.test.mjs</code></td></tr><tr><td>team guide in plain English</td><td class="num">10 of 10</td><td><code>node tests/guide.test.mjs</code></td></tr><tr><td>against ClickUp defaults and a cluttered workspace</td><td class="num">7 of 7</td><td><code>node tests/compare.test.mjs</code></td></tr>
+  <tr><td>Browser: functions, accessibility, overflow, headers, links</td><td class="num">23 of 23</td><td><code>node tools/site_qa.mjs</code></td></tr></tbody></table></div>
+  <p class="note">23 of 23 browser checks; axe 4.14.1: 0 accessibility violations in 32 views.</p>
+  <h3>Not measured</h3>
+  <ul class="notm">
+    <li>A real ClickUp workspace: this page runs the plan's rules in the browser and is not connected to ClickUp. Building it in your workspace is the first stage of the work.</li>
+    <li>Your team and clients: the agency, 14 brands, 13 people and their weekly rhythm are made up from the roles in your post.</li>
+    <li>Whether people use it: adoption is measured after two weeks of real use, not on a model.</li>
+    <li>The "When done" losses depend on an assumed lateness mix; the cluttered workspace is a model, not your workspace.</li>
+    <li>Whether your Philippines team works the Philippines' special non-working days (8, 24, 31 December) is your policy; the sheet treats them as days off.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Fettle &amp; Firth Growth, its clients, its team and their work are fictional. The holidays are real: gov.scot and Philippine Proclamations No.&nbsp;1006 (2026) and No.&nbsp;1427 (2027). ClickUp behaviour is taken from ClickUp's help pages; this page is not connected to a ClickUp workspace.</p>
+  <p>Prepared by Santiago</p>
+</footer>
+</body>
+</html>

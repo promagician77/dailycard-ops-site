@@ -1,0 +1,1116 @@
+{
+  "agency": {
+    "name": "Fettle & Firth Growth",
+    "note": "A fictional ecommerce growth agency in Edinburgh with a team in Manila, made up for this demo.",
+    "now": "2026-12-09T10:00:00Z",
+    "window": {
+      "start": "2026-12-07",
+      "end": "2027-01-29"
+    }
+  },
+  "locations": {
+    "uk": {
+      "label": "Edinburgh",
+      "country": "UK (Scotland)",
+      "tz": "Europe/London",
+      "utcOffsetInWindow": 0,
+      "calendar": "sct"
+    },
+    "ph": {
+      "label": "Manila",
+      "country": "Philippines",
+      "tz": "Asia/Manila",
+      "utcOffsetInWindow": 8,
+      "calendar": "ph"
+    }
+  },
+  "calendars": {
+    "sct": {
+      "name": "Scotland bank holidays",
+      "source": "gov.scot Scottish bank holiday dates; Royal Proclamation of 8 July 2026 (28 Dec 2026 and 4 Jan 2027 substitute days)",
+      "days": [
+        {
+          "date": "2026-11-30",
+          "name": "St Andrew's Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2026-12-28",
+          "name": "Boxing Day (substitute day)"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "2nd January (substitute day)"
+        }
+      ]
+    },
+    "ph": {
+      "name": "Philippine regular holidays and special non-working days",
+      "source": "Proclamation No. 1006 (2026) and Proclamation No. 1427 (2027)",
+      "days": [
+        {
+          "date": "2026-11-30",
+          "name": "Bonifacio Day",
+          "type": "regular"
+        },
+        {
+          "date": "2026-12-08",
+          "name": "Feast of the Immaculate Conception",
+          "type": "special"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve",
+          "type": "special"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day",
+          "type": "regular"
+        },
+        {
+          "date": "2026-12-30",
+          "name": "Rizal Day",
+          "type": "regular"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "Last Day of the Year",
+          "type": "special"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day",
+          "type": "regular"
+        }
+      ]
+    }
+  },
+  "roles": {
+    "am": "Account manager",
+    "tts_admin": "TikTok Shop admin",
+    "media_buyer": "Media buyer",
+    "creative": "Creative strategist",
+    "email": "Email and SMS specialist",
+    "creator": "Creator and UGC coordinator",
+    "webdev": "Web developer"
+  },
+  "team": [
+    {
+      "id": "callum",
+      "name": "Callum",
+      "role": "am",
+      "loc": "uk"
+    },
+    {
+      "id": "isla",
+      "name": "Isla",
+      "role": "am",
+      "loc": "uk"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "role": "am",
+      "loc": "uk"
+    },
+    {
+      "id": "rory",
+      "name": "Rory",
+      "role": "creative",
+      "loc": "uk"
+    },
+    {
+      "id": "hannah",
+      "name": "Hannah",
+      "role": "media_buyer",
+      "loc": "uk"
+    },
+    {
+      "id": "joy",
+      "name": "Joy",
+      "role": "tts_admin",
+      "loc": "ph"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "role": "tts_admin",
+      "loc": "ph"
+    },
+    {
+      "id": "rica",
+      "name": "Rica",
+      "role": "tts_admin",
+      "loc": "ph"
+    },
+    {
+      "id": "paolo",
+      "name": "Paolo",
+      "role": "media_buyer",
+      "loc": "ph"
+    },
+    {
+      "id": "bea",
+      "name": "Bea",
+      "role": "email",
+      "loc": "ph"
+    },
+    {
+      "id": "nina",
+      "name": "Nina",
+      "role": "email",
+      "loc": "ph"
+    },
+    {
+      "id": "lara",
+      "name": "Lara",
+      "role": "creator",
+      "loc": "ph"
+    },
+    {
+      "id": "jun",
+      "name": "Jun",
+      "role": "webdev",
+      "loc": "ph"
+    }
+  ],
+  "services": [
+    {
+      "id": "tts",
+      "name": "TikTok Shop",
+      "roles": [
+        "tts_admin"
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta ads",
+      "roles": [
+        "media_buyer",
+        "creative"
+      ]
+    },
+    {
+      "id": "email",
+      "name": "Email and SMS",
+      "roles": [
+        "email"
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator seeding and UGC",
+      "roles": [
+        "creator",
+        "creative"
+      ]
+    },
+    {
+      "id": "web",
+      "name": "Shopify builds",
+      "roles": [
+        "webdev"
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "id": "brightwick",
+      "name": "Brightwick Candles",
+      "type": "DTC",
+      "am": "callum",
+      "services": {
+        "tts": {
+          "tts_admin": "joy"
+        },
+        "meta": {
+          "media_buyer": "hannah",
+          "creative": "rory"
+        },
+        "email": {
+          "email": "bea"
+        }
+      }
+    },
+    {
+      "id": "moorland",
+      "name": "Moorland Pet Co",
+      "type": "Amazon-native",
+      "am": "isla",
+      "services": {
+        "tts": {
+          "tts_admin": "mark"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "kelpie",
+      "name": "Kelpie Skincare",
+      "type": "DTC",
+      "am": "priya",
+      "services": {
+        "meta": {
+          "media_buyer": "paolo",
+          "creative": "rory"
+        },
+        "email": {
+          "email": "bea"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "northstitch",
+      "name": "Northstitch Activewear",
+      "type": "DTC",
+      "am": "callum",
+      "services": {
+        "tts": {
+          "tts_admin": "rica"
+        },
+        "meta": {
+          "media_buyer": "hannah",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "saltmarsh",
+      "name": "Saltmarsh Coffee",
+      "type": "DTC",
+      "am": "isla",
+      "services": {
+        "email": {
+          "email": "nina"
+        },
+        "web": {
+          "webdev": "jun"
+        }
+      }
+    },
+    {
+      "id": "fernhollow",
+      "name": "Fernhollow Supplements",
+      "type": "Amazon-native",
+      "am": "priya",
+      "services": {
+        "tts": {
+          "tts_admin": "joy"
+        },
+        "meta": {
+          "media_buyer": "paolo",
+          "creative": "rory"
+        },
+        "email": {
+          "email": "bea"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "puffin",
+      "name": "Little Puffin Baby",
+      "type": "Amazon-native",
+      "am": "callum",
+      "services": {
+        "tts": {
+          "tts_admin": "mark"
+        }
+      }
+    },
+    {
+      "id": "grizzle",
+      "name": "Grizzle Grooming",
+      "type": "DTC",
+      "am": "isla",
+      "services": {
+        "meta": {
+          "media_buyer": "hannah",
+          "creative": "rory"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "cobble",
+      "name": "Cobble & Oak Home",
+      "type": "DTC",
+      "am": "priya",
+      "services": {
+        "web": {
+          "webdev": "jun"
+        }
+      }
+    },
+    {
+      "id": "tarn",
+      "name": "Tarn Hydration",
+      "type": "Amazon-native",
+      "am": "callum",
+      "services": {
+        "tts": {
+          "tts_admin": "rica"
+        },
+        "email": {
+          "email": "nina"
+        }
+      }
+    },
+    {
+      "id": "petalbox",
+      "name": "Petalbox Haircare",
+      "type": "DTC",
+      "am": "isla",
+      "services": {
+        "tts": {
+          "tts_admin": "joy"
+        },
+        "meta": {
+          "media_buyer": "paolo",
+          "creative": "rory"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "ridgeline",
+      "name": "Ridgeline Outdoor",
+      "type": "DTC",
+      "am": "priya",
+      "services": {
+        "meta": {
+          "media_buyer": "hannah",
+          "creative": "rory"
+        },
+        "email": {
+          "email": "bea"
+        },
+        "web": {
+          "webdev": "jun"
+        }
+      }
+    },
+    {
+      "id": "marram",
+      "name": "Marram Swim",
+      "type": "Amazon-native",
+      "am": "callum",
+      "services": {
+        "tts": {
+          "tts_admin": "mark"
+        },
+        "creator": {
+          "creator": "lara",
+          "creative": "rory"
+        }
+      }
+    },
+    {
+      "id": "quillfox",
+      "name": "Quillfox Stationery",
+      "type": "DTC",
+      "am": "isla",
+      "services": {
+        "email": {
+          "email": "nina"
+        }
+      }
+    }
+  ],
+  "statuses": {
+    "client": [
+      {
+        "name": "To do",
+        "type": "open"
+      },
+      {
+        "name": "Doing",
+        "type": "active"
+      },
+      {
+        "name": "Waiting on client",
+        "type": "active"
+      },
+      {
+        "name": "Done",
+        "type": "done"
+      },
+      {
+        "name": "Skipped",
+        "type": "closed"
+      }
+    ],
+    "card": [
+      {
+        "name": "Today",
+        "type": "open"
+      },
+      {
+        "name": "Done",
+        "type": "done"
+      },
+      {
+        "name": "Skipped",
+        "type": "closed"
+      }
+    ]
+  },
+  "customFields": [
+    {
+      "name": "Service",
+      "type": "dropdown",
+      "why": "Filters and groups every client view by service."
+    },
+    {
+      "name": "Account manager",
+      "type": "people",
+      "why": "One owner per client, shown on every client view."
+    },
+    {
+      "name": "Clients today",
+      "type": "labels",
+      "why": "On daily cards, so a client view can show who worked on it each day."
+    }
+  ],
+  "rhythm": [
+    {
+      "id": "report",
+      "scope": "client",
+      "kind": "deliverable",
+      "name": "Weekly client report sent",
+      "day": 1,
+      "role": "am",
+      "holiday": "later",
+      "note": "One report per client, every service in it."
+    },
+    {
+      "id": "checkin",
+      "scope": "client",
+      "kind": "routine",
+      "name": "Mid-week client check-in",
+      "days": [
+        3
+      ],
+      "role": "am",
+      "holiday": "skip"
+    },
+    {
+      "id": "chase",
+      "scope": "client",
+      "kind": "routine",
+      "name": "Chase anything waiting on the client",
+      "days": [
+        2
+      ],
+      "role": "am",
+      "holiday": "skip"
+    },
+    {
+      "id": "report-inputs",
+      "scope": "client",
+      "kind": "routine",
+      "name": "Check every service's numbers are in for Monday",
+      "days": [
+        4,
+        5
+      ],
+      "role": "am",
+      "holiday": "earlier"
+    },
+    {
+      "id": "tts-samples",
+      "service": "tts",
+      "kind": "deliverable",
+      "name": "Creator sample requests approved",
+      "day": 2,
+      "role": "tts_admin",
+      "holiday": "later"
+    },
+    {
+      "id": "tts-affiliates",
+      "service": "tts",
+      "kind": "routine",
+      "name": "Affiliate invites and creator replies",
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "role": "tts_admin",
+      "holiday": "skip"
+    },
+    {
+      "id": "tts-gmv",
+      "service": "tts",
+      "kind": "routine",
+      "name": "GMV Max check",
+      "days": [
+        2,
+        4
+      ],
+      "role": "tts_admin",
+      "holiday": "skip"
+    },
+    {
+      "id": "tts-ship",
+      "service": "tts",
+      "kind": "routine",
+      "name": "Sample shipping check",
+      "days": [
+        4
+      ],
+      "role": "tts_admin",
+      "holiday": "skip"
+    },
+    {
+      "id": "tts-numbers",
+      "service": "tts",
+      "kind": "routine",
+      "name": "TikTok Shop numbers for the Monday report",
+      "days": [
+        5
+      ],
+      "role": "tts_admin",
+      "holiday": "earlier"
+    },
+    {
+      "id": "meta-launch",
+      "service": "meta",
+      "kind": "deliverable",
+      "name": "New ad creatives launched",
+      "day": 3,
+      "role": "media_buyer",
+      "holiday": "earlier"
+    },
+    {
+      "id": "meta-pacing",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Spend and pacing check",
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "role": "media_buyer",
+      "holiday": "skip"
+    },
+    {
+      "id": "meta-audiences",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Audience and budget changes",
+      "days": [
+        2
+      ],
+      "role": "media_buyer",
+      "holiday": "skip"
+    },
+    {
+      "id": "meta-creatives",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Creatives ready for the Wednesday launch",
+      "days": [
+        2
+      ],
+      "role": "creative",
+      "holiday": "earlier"
+    },
+    {
+      "id": "meta-readout",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Test read-out notes",
+      "days": [
+        4
+      ],
+      "role": "media_buyer",
+      "holiday": "skip"
+    },
+    {
+      "id": "meta-numbers",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Meta numbers for the Monday report",
+      "days": [
+        5
+      ],
+      "role": "media_buyer",
+      "holiday": "earlier"
+    },
+    {
+      "id": "meta-feedback",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Creative feedback from the last launch",
+      "days": [
+        4
+      ],
+      "role": "creative",
+      "holiday": "skip"
+    },
+    {
+      "id": "meta-concepts",
+      "service": "meta",
+      "kind": "routine",
+      "name": "Concepts for next week",
+      "days": [
+        5
+      ],
+      "role": "creative",
+      "holiday": "skip"
+    },
+    {
+      "id": "email-copy",
+      "service": "email",
+      "kind": "deliverable",
+      "name": "Campaign copy approved by client",
+      "day": 2,
+      "role": "email",
+      "holiday": "later",
+      "waitsOnClient": true
+    },
+    {
+      "id": "email-send",
+      "service": "email",
+      "kind": "deliverable",
+      "name": "Email and SMS campaign sent",
+      "day": 4,
+      "role": "email",
+      "holiday": "earlier"
+    },
+    {
+      "id": "email-flows",
+      "service": "email",
+      "kind": "routine",
+      "name": "Flow health check",
+      "days": [
+        1
+      ],
+      "role": "email",
+      "holiday": "skip"
+    },
+    {
+      "id": "email-build",
+      "service": "email",
+      "kind": "routine",
+      "name": "Campaign build and test send for Thursday",
+      "days": [
+        3
+      ],
+      "role": "email",
+      "holiday": "earlier"
+    },
+    {
+      "id": "email-numbers",
+      "service": "email",
+      "kind": "routine",
+      "name": "Klaviyo numbers for the Monday report",
+      "days": [
+        5
+      ],
+      "role": "email",
+      "holiday": "earlier"
+    },
+    {
+      "id": "creator-shortlist",
+      "service": "creator",
+      "kind": "deliverable",
+      "name": "Creator shortlist approved by client",
+      "day": 1,
+      "role": "creator",
+      "holiday": "later",
+      "waitsOnClient": true
+    },
+    {
+      "id": "creator-ugc",
+      "service": "creator",
+      "kind": "deliverable",
+      "name": "UGC videos delivered to client",
+      "day": 5,
+      "role": "creator",
+      "holiday": "earlier"
+    },
+    {
+      "id": "creator-outreach",
+      "service": "creator",
+      "kind": "routine",
+      "name": "Creator outreach and replies",
+      "days": [
+        2,
+        4
+      ],
+      "role": "creator",
+      "holiday": "skip"
+    },
+    {
+      "id": "creator-ship",
+      "service": "creator",
+      "kind": "routine",
+      "name": "Seeding shipments check",
+      "days": [
+        3
+      ],
+      "role": "creator",
+      "holiday": "skip"
+    },
+    {
+      "id": "creator-brief",
+      "service": "creator",
+      "kind": "routine",
+      "name": "UGC brief notes",
+      "days": [
+        1
+      ],
+      "role": "creative",
+      "holiday": "skip"
+    },
+    {
+      "id": "creator-review",
+      "service": "creator",
+      "kind": "routine",
+      "name": "UGC review before delivery",
+      "days": [
+        3
+      ],
+      "role": "creative",
+      "holiday": "skip"
+    },
+    {
+      "id": "web-update",
+      "service": "web",
+      "kind": "deliverable",
+      "name": "Weekly build update sent",
+      "day": 5,
+      "role": "webdev",
+      "holiday": "earlier"
+    },
+    {
+      "id": "web-build",
+      "service": "web",
+      "kind": "routine",
+      "name": "Build work on the current milestone",
+      "days": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "role": "webdev",
+      "holiday": "skip"
+    }
+  ],
+  "onboarding": {
+    "shared": [
+      {
+        "id": "kickoff",
+        "name": "Kickoff call",
+        "role": "am",
+        "day": 0
+      },
+      {
+        "id": "channel",
+        "name": "Client channel and contacts set up",
+        "role": "am",
+        "day": 1
+      },
+      {
+        "id": "assets",
+        "name": "Brand assets and guidelines received",
+        "role": "am",
+        "day": 2,
+        "waitsOnClient": true
+      },
+      {
+        "id": "report-date",
+        "name": "First weekly report date agreed",
+        "role": "am",
+        "day": 3
+      }
+    ],
+    "access": [
+      {
+        "id": "acc-shopify",
+        "name": "Shopify staff account for the agency",
+        "for": [
+          "tts",
+          "meta",
+          "email",
+          "web"
+        ]
+      },
+      {
+        "id": "acc-meta",
+        "name": "Meta Business Manager partner access",
+        "for": [
+          "meta",
+          "creator"
+        ]
+      },
+      {
+        "id": "acc-tts",
+        "name": "TikTok Shop Seller Center access",
+        "for": [
+          "tts"
+        ]
+      },
+      {
+        "id": "acc-ttads",
+        "name": "TikTok Ads Manager access for GMV Max",
+        "for": [
+          "tts"
+        ]
+      },
+      {
+        "id": "acc-klaviyo",
+        "name": "Klaviyo account access",
+        "for": [
+          "email"
+        ]
+      },
+      {
+        "id": "acc-samples",
+        "name": "Sample stock confirmed for creators",
+        "for": [
+          "tts",
+          "creator"
+        ]
+      }
+    ],
+    "accessDay": 1,
+    "services": {
+      "tts": [
+        {
+          "id": "tts-audit",
+          "name": "Shop and listings audit",
+          "role": "tts_admin",
+          "day": 3,
+          "after": [
+            "acc-tts"
+          ]
+        },
+        {
+          "id": "tts-commission",
+          "name": "Affiliate commission plan agreed",
+          "role": "tts_admin",
+          "day": 4,
+          "waitsOnClient": true
+        },
+        {
+          "id": "tts-targets",
+          "name": "Creator target list",
+          "role": "tts_admin",
+          "day": 5
+        },
+        {
+          "id": "tts-first-samples",
+          "name": "First sample batch approved",
+          "role": "tts_admin",
+          "day": 7,
+          "after": [
+            "acc-samples",
+            "tts-targets"
+          ]
+        },
+        {
+          "id": "tts-gmv-live",
+          "name": "GMV Max campaign live",
+          "role": "tts_admin",
+          "day": 9,
+          "after": [
+            "acc-ttads",
+            "tts-audit"
+          ]
+        }
+      ],
+      "meta": [
+        {
+          "id": "meta-audit",
+          "name": "Ad account and pixel audit",
+          "role": "media_buyer",
+          "day": 3,
+          "after": [
+            "acc-meta",
+            "acc-shopify"
+          ]
+        },
+        {
+          "id": "meta-strategy",
+          "name": "Creative strategy agreed",
+          "role": "creative",
+          "day": 5,
+          "after": [
+            "assets"
+          ],
+          "waitsOnClient": true
+        },
+        {
+          "id": "meta-first-launch",
+          "name": "First test launched",
+          "role": "media_buyer",
+          "day": 8,
+          "after": [
+            "meta-audit",
+            "meta-strategy"
+          ]
+        }
+      ],
+      "email": [
+        {
+          "id": "email-audit",
+          "name": "Klaviyo audit",
+          "role": "email",
+          "day": 3,
+          "after": [
+            "acc-klaviyo",
+            "acc-shopify"
+          ]
+        },
+        {
+          "id": "email-flowplan",
+          "name": "Flow plan agreed",
+          "role": "email",
+          "day": 5,
+          "after": [
+            "email-audit"
+          ],
+          "waitsOnClient": true
+        },
+        {
+          "id": "email-first-send",
+          "name": "First campaign sent",
+          "role": "email",
+          "day": 8,
+          "after": [
+            "email-flowplan"
+          ]
+        },
+        {
+          "id": "email-flows-live",
+          "name": "Core flows live",
+          "role": "email",
+          "day": 14,
+          "after": [
+            "email-flowplan"
+          ]
+        }
+      ],
+      "creator": [
+        {
+          "id": "creator-brief-1",
+          "name": "Creator brief written",
+          "role": "creative",
+          "day": 3,
+          "after": [
+            "assets"
+          ]
+        },
+        {
+          "id": "creator-shortlist-1",
+          "name": "First shortlist approved by client",
+          "role": "creator",
+          "day": 5,
+          "after": [
+            "creator-brief-1"
+          ],
+          "waitsOnClient": true
+        },
+        {
+          "id": "creator-seed-1",
+          "name": "First seeding shipped",
+          "role": "creator",
+          "day": 8,
+          "after": [
+            "acc-samples",
+            "creator-shortlist-1"
+          ]
+        },
+        {
+          "id": "creator-ugc-1",
+          "name": "First UGC delivered",
+          "role": "creator",
+          "day": 15,
+          "after": [
+            "creator-seed-1"
+          ]
+        }
+      ],
+      "web": [
+        {
+          "id": "web-discovery",
+          "name": "Discovery call",
+          "role": "webdev",
+          "day": 2
+        },
+        {
+          "id": "web-design",
+          "name": "Sitemap and design approved",
+          "role": "webdev",
+          "day": 7,
+          "after": [
+            "web-discovery",
+            "assets"
+          ],
+          "waitsOnClient": true
+        },
+        {
+          "id": "web-build-1",
+          "name": "Build",
+          "role": "webdev",
+          "day": 15,
+          "after": [
+            "web-design",
+            "acc-shopify"
+          ]
+        },
+        {
+          "id": "web-qa",
+          "name": "QA on phone and desktop",
+          "role": "webdev",
+          "day": 18,
+          "after": [
+            "web-build-1"
+          ]
+        },
+        {
+          "id": "web-launch",
+          "name": "Site launched",
+          "role": "webdev",
+          "day": 20,
+          "after": [
+            "web-qa"
+          ]
+        }
+      ]
+    },
+    "rhythmOn": {
+      "name": "Weekly rhythm switched on for this service",
+      "role": "am"
+    }
+  }
+}
